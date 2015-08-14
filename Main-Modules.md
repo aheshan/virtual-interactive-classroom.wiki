@@ -13,7 +13,8 @@ This module provides chatting facility to the all clients and server to interact
 **Access Control:**
 This module provides facility like shutdown, restart and logoff of the client machine. Only administrator can perform this task.
 
-**Remote View Mode: **
+
+**Remote View Mode:**
 This module provides screen capturing facility to the administrator to watch out any particular client machine’s screen.
  
 
