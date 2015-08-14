@@ -16,6 +16,7 @@ This module provides facility like shutdown, restart and logoff of the client ma
 **Remote View Mode: **
 This module provides screen capturing facility to the administrator to watch out any particular client machine’s screen.
  
+
 **Session View:**
 This module provides server screen view to the connected clients by the server permission. Server can start the session and stop the session.
  
